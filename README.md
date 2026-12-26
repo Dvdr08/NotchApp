@@ -15,14 +15,12 @@ Needs macOS 26 or later. Works on Apple silicon and Intel Macs.
 
 ## Update
 
-1. Download the newest version and open it.
-2. Quit NotchApp from its menu bar icon.
-3. Drag the new NotchApp onto Applications and choose **Replace**. Your settings stay.
+From 0.9.7 on, NotchApp tells you when there is a new version. Click the button, and it downloads it, puts it in place and starts again. Your settings stay. It only installs a version that was signed with the same key as the one you have.
 
-If macOS says it can't check the app, do step 3 of Install again. From 0.9.6 on, NotchApp tells you when there is a new version.
+Coming from 0.9.6 or older? Once more by hand: download the newest version, quit NotchApp from its menu bar icon, drag the new one onto Applications and choose **Replace**. If macOS says it can't check the app, do step 3 of Install again.
 
 ## What goes over the internet
 
-- **Updates:** once a day it asks GitHub for the newest version number. You can turn this off.
+- **Updates:** every hour it asks GitHub for the newest version number. You can turn this off. The new version itself is only downloaded when you click.
 - **Lyrics:** the song's title, artist, album and length go to lrclib.net. You can turn this off.
 - **Weather:** your approximate location goes to open-meteo.com. This is off until you turn it on.
