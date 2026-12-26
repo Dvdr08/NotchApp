@@ -1,0 +1,28 @@
+# NotchApp
+
+Music, timers, messages, calls, files and more in the notch of your Mac.
+
+**[Download the newest version](https://github.com/Dvdr08/NotchApp/releases/latest)**
+
+Needs macOS 26 or later. Works on Apple silicon and Intel Macs.
+
+## Install
+
+1. Open the downloaded file and drag NotchApp onto the Applications folder.
+2. Open it from Applications. macOS says it can't check the app, because it isn't registered with Apple. Click **Done**.
+3. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** next to NotchApp.
+4. When macOS asks about Accessibility, turn on NotchApp there. Without it, Apple's own displays for volume, messages and calls keep showing up.
+
+## Update
+
+1. Download the newest version and open it.
+2. Quit NotchApp from its menu bar icon.
+3. Drag the new NotchApp onto Applications and choose **Replace**. Your settings stay.
+
+If macOS says it can't check the app, do step 3 of Install again. From 0.9.6 on, NotchApp tells you when there is a new version.
+
+## What goes over the internet
+
+- **Updates:** once a day it asks GitHub for the newest version number. You can turn this off.
+- **Lyrics:** the song's title, artist, album and length go to lrclib.net. You can turn this off.
+- **Weather:** your approximate location goes to open-meteo.com. This is off until you turn it on.
