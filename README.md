@@ -2,7 +2,9 @@
 
 Music, timers, messages, calls, files and more in the notch of your Mac.
 
-**[Download the newest version](https://github.com/Dvdr08/NotchApp/releases/latest)**
+### [Download the newest version](https://github.com/Dvdr08/NotchApp/releases/latest)
+
+### [Updates: what's new in every version](UPDATES.md)
 
 Needs macOS 26 or later. Works on Apple silicon and Intel Macs.
 
