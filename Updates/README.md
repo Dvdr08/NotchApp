@@ -4,6 +4,15 @@
 
 **Have 0.9.7 or newer?** Click Update in NotchApp. **Coming from an older one?** Quit NotchApp from its menu bar icon, drag the new one onto Applications and choose Replace. Your settings stay.
 
+## 0.10.0
+
+[Download 0.10.0](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.0) · 27 December 2026
+
+- A quick menu under the icon in the menu bar, with buttons you choose yourself.
+- Liquid Glass as a background for that menu, clear or frosted.
+- Swipe up and the activity slips into the notch, which stays and still opens.
+- Fixed: NotchApp could freeze while Settings was open.
+
 ## 0.9.9
 
 [Download 0.9.9](https://github.com/Dvdr08/NotchApp/releases/tag/v0.9.9) · 27 December 2026
