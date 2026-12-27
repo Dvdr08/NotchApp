@@ -11,7 +11,7 @@ Needs macOS 26 or later. Works on Apple silicon and Intel Macs.
 1. Open the downloaded file and drag NotchApp onto the Applications folder.
 2. Open it from Applications. macOS says it can't check the app, because it isn't registered with Apple. Click **Done**.
 3. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway** next to NotchApp.
-4. When macOS asks about Accessibility, turn on NotchApp there. Without it, Apple's own displays for volume, messages and calls keep showing up.
+4. NotchApp asks to replace Apple's bars. Click **Allow** and turn on NotchApp under Accessibility. Without it, Apple's own displays for volume, brightness, messages and calls keep showing up.
 
 ## Update
 
