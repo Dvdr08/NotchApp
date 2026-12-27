@@ -4,6 +4,14 @@
 
 **Have 0.9.7 or newer?** Click Update in NotchApp. **Coming from an older one?** Quit NotchApp from its menu bar icon, drag the new one onto Applications and choose Replace. Your settings stay.
 
+## 0.9.9
+
+[Download 0.9.9](https://github.com/Dvdr08/NotchApp/releases/tag/v0.9.9) · 27 December 2026
+
+- NotchApp now really asks to replace Apple's volume and brightness bars. In 0.9.8 it stayed silent on some Macs.
+- "Update available" goes before everything except calls and AirDrop.
+- If the notch is open or hidden when an update is found, it tries again within half a minute.
+
 ## 0.9.8
 
 [Download 0.9.8](https://github.com/Dvdr08/NotchApp/releases/tag/v0.9.8) · 27 December 2026
