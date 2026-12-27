@@ -1,0 +1,29 @@
+# Updates
+
+**[Download the newest version](https://github.com/Dvdr08/NotchApp/releases/latest)** · [Back to NotchApp](https://github.com/Dvdr08/NotchApp#readme)
+
+**Have 0.9.7 or newer?** Click Update in NotchApp. **Coming from an older one?** Quit NotchApp from its menu bar icon, drag the new one onto Applications and choose Replace. Your settings stay.
+
+## 0.9.8
+
+[Download 0.9.8](https://github.com/Dvdr08/NotchApp/releases/tag/v0.9.8) · 27 December 2026
+
+- A window that asks to replace Apple's volume and brightness bars.
+- No more purple dot in the menu bar while music plays.
+- Opening an empty notch is calmer.
+- Volume down goes all the way to silence.
+- Settings lines up properly.
+
+## 0.9.7
+
+[Download 0.9.7](https://github.com/Dvdr08/NotchApp/releases/tag/v0.9.7) · 27 December 2026
+
+- Updating takes one click.
+- Looks for a new version every hour instead of once a day.
+- Browsers no longer show up in the notch.
+
+## 0.9.6
+
+[Download 0.9.6](https://github.com/Dvdr08/NotchApp/releases/tag/v0.9.6) · 26 December 2026
+
+- The first public version.
