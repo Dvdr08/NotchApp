@@ -4,6 +4,14 @@
 
 **Have 0.9.7 or newer?** Click Update in NotchApp. **Coming from an older one?** Quit NotchApp from its menu bar icon, drag the new one onto Applications and choose Replace. Your settings stay.
 
+## 0.10.2
+
+[Download 0.10.2](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.2) · 29 December 2026
+
+- Fixed: Lock Mac opened the screenshot bar. Now it locks your Mac.
+- Fixed: Display Off came back on right away. Now it stays off.
+- Fixed: Mirror stayed open. Now a click anywhere else closes it and turns the camera off.
+
 ## 0.10.1
 
 [Download 0.10.1](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.1) · 29 December 2026
