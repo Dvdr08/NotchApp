@@ -4,6 +4,14 @@
 
 **Have 0.9.7 or newer?** Click Update in NotchApp. **Coming from an older one?** Quit NotchApp from its menu bar icon, drag the new one onto Applications and choose Replace. Your settings stay.
 
+## 0.10.1
+
+[Download 0.10.1](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.1) · 29 December 2026
+
+- Seven more buttons for the quick menu, like Dark Mode, Screenshot and Lock Mac.
+- An island in the menu bar on displays without a notch.
+- Clear Glass is really clear, with a soft blur behind the menu. No more purple in the glass.
+
 ## 0.10.0
 
 [Download 0.10.0](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.0) · 27 December 2026
