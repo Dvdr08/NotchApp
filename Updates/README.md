@@ -4,6 +4,15 @@
 
 **Have 0.9.7 or newer?** Click Update in NotchApp. **Coming from an older one?** Quit NotchApp from its menu bar icon, drag the new one onto Applications and choose Replace. Your settings stay.
 
+## 0.10.4
+
+[Download 0.10.4](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.4) · 30 December 2026
+
+- Seven styles for the open island, with its own size, corners and distance from the top.
+- A timer for Keep Awake, behind the small clock on its button.
+- Liquid Glass that bends what is behind it, much more like Apple's own.
+- In Settings, the preview stays in view while you scroll.
+
 ## 0.10.3
 
 [Download 0.10.3](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.3) · 29 December 2026
