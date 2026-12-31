@@ -4,6 +4,16 @@
 
 **Have 0.9.7 or newer?** Click Update in NotchApp. **Coming from an older one?** Quit NotchApp from its menu bar icon, drag the new one onto Applications and choose Replace. Your settings stay.
 
+## 0.10.5
+
+[Download 0.10.5](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.5) · 31 December 2026
+
+- Smoother movement throughout, from the quick menu to the tray, switches, numbers and loading rings.
+- A soft glow along the edge while an update downloads or Claude Code or Codex is working.
+- AirPods turn around in the notch when they connect.
+- Search in Settings opens from an icon, or with ⌘F.
+- Fixed: the settings button in the quick menu preview flashed while you scrolled.
+
 ## 0.10.4
 
 [Download 0.10.4](https://github.com/Dvdr08/NotchApp/releases/tag/v0.10.4) · 30 December 2026
